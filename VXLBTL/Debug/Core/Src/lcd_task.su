@@ -1,0 +1,2 @@
+lcd_task.c:21:6:LCD_Task_Init	8	static
+lcd_task.c:26:6:LCD_Task_Run	16	static

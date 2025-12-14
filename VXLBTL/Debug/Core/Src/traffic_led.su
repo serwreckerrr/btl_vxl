@@ -1,0 +1,5 @@
+traffic_led.c:30:6:Traffic_Light_Init	8	static
+traffic_led.c:40:6:Set_Traffic_Light	40	static
+traffic_led.c:59:6:LED_TRAFFIC_LOAD_BUFFER	4	static
+traffic_led.c:71:6:LED_TRAFFIC_STORE_BUFFER	16	static
+traffic_led.c:91:6:LED_TRAFFIC_RUN	8	static
